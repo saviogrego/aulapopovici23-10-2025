@@ -1,3 +1,7 @@
+Sávio Gabriel Grego Pereira - 2510472
+Gabriel de Oliveira - 2507887
+CCO - 1/2 - B
+
 ## API de Cadastro de Alunos e Cálculo de Médias
 
 Este projeto é uma API em Node.js com TypeScript que se conecta a um banco de dados PostgreSQL. O objetivo principal é simular o cadastro de um aluno, coletar as notas de 8 provas em três disciplinas e salvar as informações básicas do aluno junto com as médias finais calculadas diretamente no código.
